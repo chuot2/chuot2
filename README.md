@@ -1,4 +1,4 @@
-![ChuotVerse — One Universe. Endless Possibilities.](banner.png)
+![ChuotVerse — One Universe. Endless Possibilities.](https://raw.githubusercontent.com/chuot2/chuot2/main/banner.png)
 
 I build tools for telling stories in Vietnamese. Some stories start as a draft, some become audiobooks, and one puts you aboard a steam train in 1899.
 
